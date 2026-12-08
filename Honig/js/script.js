@@ -197,7 +197,7 @@ function showDropdownMenu() {
 
 
 loadEventData();
-showEvents();
+//showEvents();
 
 /*languagePicker*/
 const selected = document.getElementById("selectedLang");
