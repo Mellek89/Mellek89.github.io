@@ -152,7 +152,10 @@ function selectEvent(item) {
     current.setDate(current.getDate() + 1);
   }
 }
-
+document.getElementById("eventList").addEventListener("click", (e) => {
+  const item = e.target.closest(".event-item");
+  if (item) selectEvent(item);
+});
 function showEvents() {
   const eventList = document.getElementById("eventList");
   if (!eventList) return;
@@ -166,10 +169,7 @@ function showEvents() {
     return;
   }
 
-  eventList.addEventListener("click", (e) => {
-    const item = e.target.closest(".event-item");
-    if (item) selectEvent(item);
-  });
+
 
   // 👉 DEFAULT: erstes Event auswählen
   const firstItem = eventList.querySelector(".event-item");
