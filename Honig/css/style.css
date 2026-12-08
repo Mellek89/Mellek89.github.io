@@ -721,6 +721,12 @@ grid-column: 3/4;
 	margin-top: 25px;
   
 }
+.no-events {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-style: italic;
+}
 
 .selected-day::before {
   border: 2px solid rgba(238,184,52);

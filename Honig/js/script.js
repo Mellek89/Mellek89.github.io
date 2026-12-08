@@ -93,7 +93,7 @@ const renderCalender = () => {
             eventListDiv.appendChild(div); 
         });
     }
-
+showEvents();
 }	 
 
 prevNextIcon.forEach(icon => {
@@ -156,6 +156,15 @@ function selectEvent(item) {
 function showEvents() {
   const eventList = document.getElementById("eventList");
   if (!eventList) return;
+ const items = eventList.querySelectorAll(".event-item");
+  if (items.length === 0) {
+    eventList.innerHTML = `
+      <p class="no-events">
+        Für diesen Monat existieren keine Termine.
+      </p>
+    `;
+    return;
+  }
 
   eventList.addEventListener("click", (e) => {
     const item = e.target.closest(".event-item");
