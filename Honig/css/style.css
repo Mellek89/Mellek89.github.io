@@ -340,7 +340,22 @@ opacity: 0.3;
 }
 
 /*index.html*/
+.hero-text{
+  width: 300px;
+}
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    z-index: 2;
+}
 
+.hero-text h1 {
+    margin: 0;
+}
 .buzzing{
 font-size: medium;
   text-align: center;
@@ -848,8 +863,6 @@ padding: 1em;
 .hero-text,
 .contactHero-text {
   position: absolute;
-  top: 120px;
-  left: 50%;
   transform: translate(-50%, -50%);
   text-shadow: 0 3px 8px rgba(0,0,0,0.8),
                0 6px 20px rgba(0,0,0,0.7);
@@ -863,6 +876,8 @@ padding: 1em;
   gap: 1em;
   top: 335px;
 }
+
+
 
 .hero-text h1,
 .contactHero-text h1{
@@ -1067,6 +1082,18 @@ footer.footer .rechte-vorbehalten {
     gap: 2rem;
      
   }
+
+
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+.hero-text{
+  width: 400px;
+}
+  .hero-text h1{
+ font-size: 32px;
+  }
 }
 
 /* Desktop */
@@ -1229,8 +1256,8 @@ width: 80%;
   top: 400px;
 }
 .hero-text {
-
-  top: 250px; 
+width: 500px;
+/*  top: 250px;*/ 
 
 }
 

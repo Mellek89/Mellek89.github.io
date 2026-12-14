@@ -10,62 +10,11 @@
     },
     {
       "month": "März",
-      "events": [
-        {
-          "name": "Erster Bienenstock – und jetzt?",
-          "dates": [
-            {
-              "day": 1,
-              "month": 2,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        }
-      ]
+      "events": []
     },
     {
       "month": "April",
-      "events": [
-        {
-          "name": "Erster Bienenstock – und jetzt?",
-          "dates": [
-            {
-              "day": 1,
-              "month": 3,
-              "year": 2026
-            },
-            {
-              "day": 3,
-              "month": 3,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        },
-        {
-          "name": "Noch ein Event",
-          "dates": [
-            {
-              "day": 15,
-              "month": 3,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        },
-        {
-          "name": "Und noch eins...",
-          "dates": [
-            {
-              "day": 25,
-              "month": 3,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        }
-      ]
+      "events": []
     },
     {
       "month": "Mai",
@@ -89,60 +38,11 @@
     },
     {
       "month": "Oktober",
-      "events": [
-        {
-          "name": "Erster Bienenstock – und jetzt?",
-          "dates": [
-            {
-              "day": 1,
-              "month": 9,
-              "year": 2026
-            },
-            {
-              "day": 3,
-              "month": 9,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        },
-            {
-          "name": "Hummel Brummel Bummel",
-          "dates": [
-             {
-              "day": 12,
-              "month": 9,
-              "year": 2026
-            },
-            {
-              "day": 31,
-              "month": 9,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        }
-      ]
+      "events": []
     },
     {
       "month": "November",
-      "events": [
-        {
-          "name": "Hummel Brummel Bummel",
-          "dates": [
-             {
-              "day": 1,
-              "month": 10,
-              "year": 2026
-            },
-             {
-              "day": 10,
-              "month": 10,
-              "year": 2026
-            }
-      ]
-    }
-     ]
+      "events": []
 },
     {
       "month": "Dezember",

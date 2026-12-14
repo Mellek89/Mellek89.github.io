@@ -25,7 +25,7 @@ function getMonatsname(monatNummer) {
   return formatter.format(date); // z. B. "März"
 }
 async function loadEventData() {
-  const lang = window.location.pathname.split("/")[2];
+  const lang = window.location.pathname.split("/")[1];
   try {
     const response = await fetch(`../data/cursos-${lang}.json`); // Name deiner externen Datei
     if (!response.ok) throw new Error("JSON konnte nicht geladen werden");
@@ -152,10 +152,14 @@ function selectEvent(item) {
     current.setDate(current.getDate() + 1);
   }
 }
-document.getElementById("eventList").addEventListener("click", (e) => {
-  const item = e.target.closest(".event-item");
-  if (item) selectEvent(item);
-});
+const eventListElement = document.getElementById("eventList");
+
+if (eventListElement) {
+  eventListElement.addEventListener("click", (e) => {
+    const item = e.target.closest(".event-item");
+    if (item) selectEvent(item);
+  });
+}
 function showEvents() {
   const eventList = document.getElementById("eventList");
   if (!eventList) return;

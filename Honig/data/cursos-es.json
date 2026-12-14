@@ -7,33 +7,8 @@
       ]
     },
     { "month": "Februar", "events": [] },
-    { "month": "März", "events": [
- {
-          "name": "Primera colmena. ¿Y ahora qué?",
-          "dates": [
-            {"day": 1, "month": 2, "year": 2026}
-          ],
-          "isWeekly": false
-        }
-
-    ] },
-    { "month": "April", "events": [
-      {
-          "name": "Primera colmena. ¿Y ahora qué?",
-          "dates": [
-            {"day": 1, "month": 3, "year": 2026}
-          ],
-          "isWeekly": false
-        },{
-          "name": "un otra actividad",
-          "dates": [
-            {"day": 1, "month": 3, "year": 2026},
-             {"day": 10, "month": 3, "year": 2026}
-          ],
-          "isWeekly": false
-        }
-
-    ] },
+    { "month": "März", "events": [] },
+    { "month": "April", "events": [] },
     { "month": "Mai", "events": [] },
     { "month": "Juni", "events": [] },
     { "month": "Juli", "events": [] },
@@ -41,60 +16,11 @@
     { "month": "September", "events": [] },
     {
       "month": "Oktober",
-      "events": [
-        {
-          "name": "¿Tu primera colmena… y ahora qué?",
-          "dates": [
-            {
-              "day": 1,
-              "month": 9,
-              "year": 2026
-            },
-            {
-              "day": 3,
-              "month": 9,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        },
-            {
-          "name": "Hummel Brummel Bummel",
-          "dates": [
-             {
-              "day": 12,
-              "month": 9,
-              "year": 2026
-            },
-            {
-              "day": 31,
-              "month": 9,
-              "year": 2026
-            }
-          ],
-          "isWeekly": false
-        }
-      ]
+      "events": []
     },
        {
       "month": "November",
-      "events": [
-        {
-          "name": "Hummy Bzzzzz Bzzzz",
-          "dates": [
-             {
-              "day": 1,
-              "month": 10,
-              "year": 2026
-            },
-             {
-              "day": 10,
-              "month": 10,
-              "year": 2026
-            }
-      ]
-    }
-     ]
+      "events": []
 },
     { "month": "Dezember", "events": [] }
   ]
