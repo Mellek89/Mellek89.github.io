@@ -11,7 +11,7 @@ currMonth = date.getMonth();
 const currentDate = document.querySelector(".current-date");
 const daysTag = document.querySelector(".days");
 let prevNextIcon = document.querySelectorAll(".icons span");
-
+const lang = window.location.pathname.split("/")[1];
 
 //let daysInput = document.querySelector(".days").children;
 
@@ -165,13 +165,20 @@ function showEvents() {
   if (!eventList) return;
  const items = eventList.querySelectorAll(".event-item");
   if (items.length === 0) {
-    eventList.innerHTML = `
-      <p class="no-events">
-        Für diesen Monat existieren keine Termine.
-      </p>
-    `;
-    return;
-  }
+
+        const messages = {
+            de: "Für diesen Monat existieren keine Termine.",
+            en: "There are no events scheduled for this month.",
+            es: "No hay eventos programados para este mes."
+        };
+
+        eventList.innerHTML = `
+            <p class="no-events">
+                ${messages[lang] || messages.de}
+            </p>
+        `;
+        return;
+    }
 
 
 
