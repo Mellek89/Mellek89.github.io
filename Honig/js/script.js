@@ -11,7 +11,7 @@ currMonth = date.getMonth();
 const currentDate = document.querySelector(".current-date");
 const daysTag = document.querySelector(".days");
 let prevNextIcon = document.querySelectorAll(".icons span");
-const lang = window.location.pathname.split("/")[1];
+const lang = window.location.pathname.split("/")[2];
 
 //let daysInput = document.querySelector(".days").children;
 
@@ -25,7 +25,7 @@ function getMonatsname(monatNummer) {
   return formatter.format(date); // z. B. "März"
 }
 async function loadEventData() {
-  const lang = window.location.pathname.split("/")[1];
+  const lang = window.location.pathname.split("/")[2];
   try {
     const response = await fetch(`../data/cursos-${lang}.json`); // Name deiner externen Datei
     if (!response.ok) throw new Error("JSON konnte nicht geladen werden");
