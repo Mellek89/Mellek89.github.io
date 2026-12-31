@@ -1,10 +1,16 @@
 <!DOCTYPE html>
-<html lang = "en"  dir = "ltr">
+<html lang = "de"  dir = "ltr">
     
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  
+  <!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://stats.lango-laenge.de/js/pa-GXyOVXSxAis_N-e50mFWs.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
   <!-- Cache deaktivieren -->
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate, max-age=0">
   <meta http-equiv="Pragma" content="no-cache">
@@ -20,7 +26,7 @@
   <title>Admin</title>
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" sizes="32x32" href="./imagesOptimized/images/Lango-laenge-Logo.png">
+  <link rel="icon" type="image/png"  href="./imagesOptimized/images/logo.svg">
 
   <link rel="stylesheet" href="style.css">
 
@@ -243,7 +249,7 @@ document.getElementById("create").addEventListener("click", function() {
    
   if (!token) {
     // Kein Token → zurück zum Login
-    window.location.href = "/login.html";
+    window.location.href = "/login";
     return null;
   }
 
@@ -253,10 +259,13 @@ document.getElementById("create").addEventListener("click", function() {
       headers: { "Authorization": "Bearer " + token }
     });
 
+    console.log("[Admin-Check] /verify Antwort-Status:", res.status);
+
     if (!res.ok) {
       // Token abgelaufen oder ungültig
+       console.error("[Admin-Check] GRUND 2: /verify fehlgeschlagen:", res.status, errText);
       localStorage.removeItem("jwt");
-      window.location.href = "/login.html";
+      window.location.href = "/login";
       return null;
     }
 
@@ -265,7 +274,7 @@ document.getElementById("create").addEventListener("click", function() {
     return data;
   } catch (err) {
     console.error("Verbindungsfehler bei Tokenprüfung:", err);
-    window.location.href = "/login.html";
+    window.location.href = "/login";
   }
 }
 
@@ -282,7 +291,7 @@ socket.on("forceLogout", () => {
   console.warn(" Sitzung abgelaufen. Du wirst ausgeloggt...");
   localStorage.removeItem("jwt");
   alert("Deine Sitzung ist abgelaufen. Bitte melde dich erneut an.");
-  window.location.href = "/login.html";
+  window.location.href = "/login";
 });
  socket.on("connect", () => {
     console.log("🔌 Verbunden als:", user.username);
@@ -321,7 +330,7 @@ socket.on("forceLogout", () => {
           headers: { "Authorization": "Bearer " + token }
         });
         localStorage.removeItem("jwt");
-        window.location.href = "/login.html";
+        window.location.href = "/login";
       });
     }
   });

@@ -2682,7 +2682,12 @@
         "Wochenmarkt Ehrenbreitstein<br/>",
         "Wochenmarkt Selters ",
         "Katharinenmarkt (Hachenburg)<br/>",
-        "Karlsruher Herbstmess'<br/>"
+        "Karlsruher Herbstmess'<br/>",
+        "Christkindlesmarkt Karlsruhe<br/>",
+        "Ettlinger Sternlesmarkt<br/>",
+        "Mannheimer Märchenwald<br/>Paradeplatz",
+        "Mittelalterlicher Weihnachtsmarkt<br/>Durlach",
+        "Rastatter Weihnachtsmarkt<br/>"
       ],
       "Wochenmarkt Ehrenbreitstein<br/>": {
         "dates": [
@@ -2807,13 +2812,833 @@
         ],
         "owner": "Uwe",
         "isWeekly": false
+      },
+      "Christkindlesmarkt Karlsruhe<br/>": {
+        "dates": [
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Ettlinger Sternlesmarkt<br/>": {
+        "dates": [
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Mannheimer Märchenwald<br/>Paradeplatz": {
+        "dates": [
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Mittelalterlicher Weihnachtsmarkt<br/>Durlach": {
+        "dates": [
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Uwe",
+        "isWeekly": false
+      },
+      "Rastatter Weihnachtsmarkt<br/>": {
+        "dates": [
+          {
+            "day": 19,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Uwe",
+        "isWeekly": false
       }
     },
     {
       "month": "Dezember",
       "events": [
         "Wochenmarkt Ehrenbreitstein<br/>",
-        "Wochenmarkt Selters "
+        "Wochenmarkt Selters ",
+        "Christkindlesmarkt Karlsruhe<br/>",
+        "Ettlinger Sternlesmarkt<br/>",
+        "Mannheimer Märchenwald<br/>Paradeplatz",
+        "Mittelalterlicher Weihnachtsmarkt<br/>Durlach",
+        "Rastatter Weihnachtsmarkt<br/>"
       ],
       "Wochenmarkt Ehrenbreitstein<br/>": {
         "dates": [
@@ -2876,6 +3701,821 @@
         ],
         "owner": "Jan",
         "isWeekly": true
+      },
+      "Christkindlesmarkt Karlsruhe<br/>": {
+        "dates": [
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Ettlinger Sternlesmarkt<br/>": {
+        "dates": [
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Mannheimer Märchenwald<br/>Paradeplatz": {
+        "dates": [
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Gernot",
+        "isWeekly": false
+      },
+      "Mittelalterlicher Weihnachtsmarkt<br/>Durlach": {
+        "dates": [
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Uwe",
+        "isWeekly": false
+      },
+      "Rastatter Weihnachtsmarkt<br/>": {
+        "dates": [
+          {
+            "day": 19,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 24,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 25,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 26,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 27,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 28,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 29,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 30,
+            "month": 10,
+            "year": 2026
+          },
+          {
+            "day": 1,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 2,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 3,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 4,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 5,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 6,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 7,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 8,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 9,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 10,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 11,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 12,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 13,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 14,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 15,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 16,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 17,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 18,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 19,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 20,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 21,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 22,
+            "month": 11,
+            "year": 2026
+          },
+          {
+            "day": 23,
+            "month": 11,
+            "year": 2026
+          }
+        ],
+        "owner": "Uwe",
+        "isWeekly": false
       }
     }
   ],
@@ -2910,7 +4550,12 @@
         "Rastatter Herbstjahrmarkt<br/>",
         "Bühler Zwetschgenfest<br/>",
         "Durlacher Kerwe",
-        "Karlsruher Herbstmess'<br/>"
+        "Karlsruher Herbstmess'<br/>",
+        "Christkindlesmarkt Karlsruhe<br/>",
+        "Ettlinger Sternlesmarkt<br/>",
+        "Mannheimer Märchenwald<br/>Paradeplatz",
+        "Mittelalterlicher Weihnachtsmarkt<br/>Durlach",
+        "Rastatter Weihnachtsmarkt<br/>"
       ]
     },
     "Mittelrhein": {
